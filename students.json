@@ -1,0 +1,92 @@
+[
+  {
+    "student_id": 1,
+    "first_name": "Иван",
+    "last_name": "Иванов",
+    "date_of_birth": "1998-05-15",
+    "email": "ivan.ivanov@example.com",
+    "phone_number": "+7 (123) 456-7890",
+    "course": 1
+  },
+  {
+    "student_id": 3,
+    "first_name": "Алексей",
+    "last_name": "Смирнов",
+    "date_of_birth": "2000-03-10",
+    "email": "alexey.smirnov@example.com",
+    "phone_number": "+7 (345) 678-9012",
+    "course": 1
+  },
+  {
+    "student_id": 4,
+    "first_name": "Мария",
+    "last_name": "Козлова",
+    "date_of_birth": "1997-11-25",
+    "email": "maria.kozlova@example.com",
+    "phone_number": "+7 (555) 555-55-55",
+    "course": 1
+  },
+  {
+    "student_id": 5,
+    "first_name": "Дмитрий",
+    "last_name": "Соколов",
+    "date_of_birth": "1999-04-03",
+    "email": "dmitry.sokolov@example.com",
+    "phone_number": "+7 (567) 890-1234",
+    "course": 3
+  },
+  {
+    "student_id": 6,
+    "first_name": "Анна",
+    "last_name": "Игнатьева",
+    "date_of_birth": "2001-07-18",
+    "email": "anna.ignatyeva@example.com",
+    "phone_number": "+7 (678) 901-2345",
+    "course": 1
+  },
+  {
+    "student_id": 7,
+    "first_name": "Алексей",
+    "last_name": "Семенов",
+    "date_of_birth": "1996-09-20",
+    "email": "a.semenov@example.com",
+    "phone_number": "+79998887766",
+    "course": 3
+  },
+  {
+    "student_id": 9,
+    "first_name": "Константин",
+    "last_name": "Федоров",
+    "date_of_birth": "1997-12-05",
+    "email": "konstantin.fedorov@example.com",
+    "phone_number": "+7 (901) 234-5678",
+    "course": 1
+  },
+  {
+    "student_id": 10,
+    "first_name": "Ольга",
+    "last_name": "Никитина",
+    "date_of_birth": "1999-06-20",
+    "email": "olga.nikitina@example.com",
+    "phone_number": "+7 (012) 345-6789",
+    "course": 3
+  },
+  {
+    "student_id": 11,
+    "first_name": "Алексей",
+    "last_name": "Смирнов",
+    "date_of_birth": "2000-03-15",
+    "email": "aleksey.smirnov@example.com",
+    "phone_number": "+79991234567",
+    "course": 2
+  },
+  {
+    "student_id": 12,
+    "first_name": "Николай",
+    "last_name": "Козлов",
+    "date_of_birth": "1996-09-20",
+    "email": "n.kozlov@example.com",
+    "phone_number": "+7 (985) 566-45-14",
+    "course": 2
+  }
+]
